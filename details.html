@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل السيارة - معرض السيارات</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts for Modern Arabic Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="details-body">
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fa-solid fa-car-side logo-icon"></i>
+                <div class="logo-text">
+                    <h1>معرض السيارات</h1>
+                    <p>تأجير سيارات فاخرة</p>
+                </div>
+            </div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">الرئيسية</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <a href="index.html" class="back-link">
+                <i class="fa-solid fa-arrow-right"></i>
+                العودة إلى القائمة
+            </a>
+
+            <div class="details-container">
+                <div class="details-content">
+                    <div class="car-title">
+                        <h2 id="detail-name">تويوتا كامري</h2>
+                        <span class="car-model" id="detail-model">تويوتا كامري - 2020</span>
+                    </div>
+
+                    <p class="car-description" id="detail-desc">
+                        خيارك المثالي لراحة يومية واقتصاد في الوقود مع أداء موثوق وأناقة هادئة
+                    </p>
+
+                    <div class="specs-section">
+                        <h3>المواصفات الأساسية</h3>
+                        <div class="specs-grid">
+                            <div class="spec-card">
+                                <i class="fa-solid fa-gas-pump spec-icon"></i>
+                                <div class="spec-info">
+                                    <span class="spec-label">نوع الوقود</span>
+                                    <span class="spec-value" id="detail-fuel">هجين</span>
+                                </div>
+                            </div>
+                            <div class="spec-card">
+                                <i class="fa-solid fa-gear spec-icon"></i>
+                                <div class="spec-info">
+                                    <span class="spec-label">ناقل الحركة</span>
+                                    <span class="spec-value" id="detail-transmission">أوتوماتيك</span>
+                                </div>
+                            </div>
+                            <div class="spec-card">
+                                <i class="fa-regular fa-calendar spec-icon"></i>
+                                <div class="spec-info">
+                                    <span class="spec-label">سنة الصنع</span>
+                                    <span class="spec-value" id="detail-year">2020</span>
+                                </div>
+                            </div>
+                            <div class="spec-card">
+                                <i class="fa-solid fa-user-group spec-icon"></i>
+                                <div class="spec-info">
+                                    <span class="spec-label">عدد المقاعد</span>
+                                    <span class="spec-value" id="detail-seats">4 مقاعد</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="features-section">
+                        <h3>المميزات</h3>
+                        <ul class="features-list" id="detail-features">
+                            <li><i class="fa-regular fa-circle-check"></i> نظام ملاحة GPS</li>
+                            <li><i class="fa-regular fa-circle-check"></i> بلوتوث و USB</li>
+                            <li><i class="fa-regular fa-circle-check"></i> حساسات وقوف</li>
+                            <li><i class="fa-regular fa-circle-check"></i> كاميرا خلفية</li>
+                        </ul>
+
+                        <button id="btnToggleBooking" class="btn-book-now" style="margin-bottom: 20px;">احجز
+                            الان</button>
+                    </div>
+
+                    <div class="booking-section" id="bookingSection" style="display: none;">
+                        <h3>معلومات الحجز</h3>
+                        <form class="booking-form"
+                            onsubmit="event.preventDefault(); alert('تم تأكيد الحجز بنجاح سيتم التواصل بك خلال 24 ساعة لتأكيد الحجز!'); window.location.href='index.html';">
+                            <div class="form-group">
+                                <label>الاسم الكامل</label>
+                                <input type="text" placeholder="أدخل اسمك الكامل" required>
+                            </div>
+                            <div class="form-group">
+                                <label>البريد الإلكتروني</label>
+                                <input type="email" placeholder="example@email.com" required>
+                            </div>
+                            <div class="form-group phone-group">
+                                <label>رقم الجوال</label>
+                                <div class="phone-input">
+                                    <input type="text" placeholder="5xxxxxxxx" pattern="\d{9}" title="يجب إدخال 9 أرقام"
+                                        required>
+                                    <span class="country-code">+966</span>
+                                </div>
+                                <small>يجب إدخال 9 أرقام</small>
+                            </div>
+                            <div class="form-group">
+                                <label>تاريخ بداية الحجز</label>
+                                <input type="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label>تاريخ نهاية الحجز</label>
+                                <input type="date" required>
+                            </div>
+                            <button type="submit" class="btn-confirm active">تأكيد الحجز</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="details-image-container">
+                    <img src="images/images (2).jpeg" alt="تويوتا كامري" class="details-image" id="detail-image">
+                    <div class="price-tag" id="detail-price">
+                        150 ريال/يوم
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const btnToggleBooking = document.getElementById('btnToggleBooking');
+            const bookingSection = document.getElementById('bookingSection');
+
+            btnToggleBooking.addEventListener('click', () => {
+                if (bookingSection.style.display === 'none' || bookingSection.style.display === '') {
+                    bookingSection.style.display = 'block';
+                } else {
+                    bookingSection.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
